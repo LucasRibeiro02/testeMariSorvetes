@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mari Sorvetes</title>
+</head>
+
+<body>
+    <script src="script.js"></script>
+    <header>
+
+    <div class="header-container">
+        <div class="logo-header">
+            <img src="imagens/logoHD.png" alt="Mari Sorvetes">
+            <h1></h1>
+        </div>
+
+        <nav class="menu">
+            <div class="dropdown">
+            <a href="#cardapio" class="dropdown-toggle">
+                <svg><!-- ícone do cardápio das Neves --></svg>
+                Cardápio
+            </a>
+
+            <div class="dropdown-menu">
+                <a href="#milkshakes">Milk Shakes</a>
+                <a href="#casquinhas">Casquinhas</a>
+                <a href="#acai">Açaí</a>
+                <a href="#sucos">Sucos</a>
+            </div>
+        </div>
+
+        <a href="#sobre">
+            <svg></svg>
+            Sobre
+        </a>
+
+        <a href="#contato">
+            <svg></svg>
+            Contato
+        </a>
+        </nav>
+    </div>
+
+        
+</section>
+
+<a href="https://wa.me/5517992627106?text=Olá! Gostaria de mais informações" 
+   class="whatsapp-fixo" 
+   target="_blank" 
+   aria-label="Fale conosco pelo WhatsApp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" 
+         alt="WhatsApp">
+</a>
+
+<div class="lightbox" id="lightbox">
+    <span class="fechar" id="fechar">&times;</span>
+    <img id="lightbox-img" alt="Imagem ampliada">
+</div>
+
+</header>
+
+<div class="header-divider"></div>
+
+<section class="banner">
+  <div class="banner-botoes">
+    <a class="btn-primario" href="#cardapio">Ver Cardápio</a>
+  </div>
+</section>
+
+<div class="modal">
+    <span class="modal-close">&times;</span>
+    <img src="" alt="">
+</div>
+
+<div class="lightbox" id="lightbox">
+    <img id="lightbox-img">
+</div>
+
+<section class="galeria">
+    <div class="galeria-logo">
+        <img src="imagens/galeriaLogo.png" alt="Nossos Sorvetes">
+    </div>
+
+    <div class="grid-galeria">
+        <div class="item-galeria">
+            <img src="imagens/sorvete6.jpg" alt="Sorvete de Morango">
+
+            <div class="overlay">
+                <span class="titulo-sabor">Morango</span>
+                <img src="imagens/expand.png" alt="Expandir imagem">
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="imagens/sorvete2.jpg" alt="Sorvete de Chocolate">
+
+            <div class="overlay">
+                <span class="titulo-sabor">Chocolate</span>
+                <img src="imagens/expand.png" alt="Expandir imagem">
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="imagens/sorvete3.jpg" alt="Sorvete de Creme">
+
+            <div class="overlay">
+                <span class="titulo-sabor">Macarujá</span>
+                <img src="imagens/expand.png" alt="Expandir imagem">
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="imagens/sorvete4.jpg" alt="Sorvete de Manga">
+            
+            <div class="overlay">
+                <span class="titulo-sabor">Manga</span>
+                <img src="imagens/expand.png" alt="Expandir imagem">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="sobre-container">
+
+    <div class="sobre-texto">
+      <img src="imagens/sobreLogo.png" alt="Sobre Nós" class="sobre-titulo-img">
+
+      <h3>Mais que sorvetes, momentos felizes</h3>
+
+      <p>
+        A Mari Sorvetes nasceu com o objetivo de levar sabor, carinho e qualidade para cada cliente.
+        Trabalhamos com ingredientes selecionados e muito amor em cada detalhe.
+      </p>
+    </div>
+
+    <div class="sobre-imagem">
+      <img src="imagens/espacoFisico.png" alt="Nosso espaço">
+    </div>
+
+  </div>
+</section>
+
+<section id="cardapio" class="galeria">
+    <h2>Trabalhamos com:</h2>
+
+    <div class="cards">
+        <div class="card">🍦 Sorvete</div>
+        <div class="card"> 🟪 Açaí</div>
+        <div class="card">🍹 Suco</div>
+    </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="contato-container">
+
+    <div class="contato-info">
+      <h2>Venha nos visitar</h2>
+
+      <p><strong>Endereço:</strong> Rua Quinze de Novembro, 827 — Pindorama/SP</p>
+      <p><strong>Telefone:</strong> (17) 99999-9999</p>
+      <p><strong>Horário:</strong> Seg a Dom — 13h às 22h</p>
+
+      <a class="btn-primario" href="https://wa.me/5517992627106?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20sorvetes%20da%20Mari%20Sorvetes" target="_blank">
+        <svg class="icon-whatsapp" viewBox="0 0 32 32" aria-hidden="true">
+            <path fill="currentColor"
+            d="M19.11 17.21c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.2-1.35-.82-.73-1.38-1.63-1.54-1.9-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.02-.22-.53-.45-.46-.61-.47l-.52-.01c-.18 0-.48.07-.73.34-.25.27-.96.93-.96 2.27s.99 2.64 1.13 2.82c.14.18 1.95 2.98 4.73 4.18.66.28 1.18.45 1.58.58.66.21 1.27.18 1.75.11.53-.08 1.6-.65 1.82-1.27.23-.62.23-1.15.16-1.27-.07-.11-.25-.18-.52-.32z"/>
+        </svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+
+    <div class="contato-mapa">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.1091138803245!2d-48.90832282602318!3d-21.187823978704476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bea7b367f1e4f7%3A0xd553270d3b6f061!2sR.%20Quinze%20de%20Novembro%2C%20827%20-%20Pindorama%2C%20SP%2C%2015830-000!5e0!3m2!1spt-BR!2sbr!4v1768566295997!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<footer class="rodape">
+  © 2026 Mari Sorvetes • Desenvolvido por 
+  <span class="avenitech">
+    Aveni<span class="tech">Tech</span>
+  </span>
+</footer>
+
+
+</body>
+
+</html>
